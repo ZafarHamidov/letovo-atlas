@@ -1,7 +1,7 @@
-:HL["/letovo-atlas/_next/static/chunks/0j2i1ub7l5w51.css","style"]
+:HL["/letovo-atlas/_next/static/chunks/03ncq94xr73xr.css","style"]
 :HL["/letovo-atlas/_next/static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/letovo-atlas/_next/static/media/e0d4ce99e5a5209f-s.p.1jwcpm6w583_v.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/letovo-atlas/_next/static/media/e93dad723b20f1c1-s.p.3psl0_mnhzy2y.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"about","h":96,"c":"$Q2"}]]
-0:{"b":"zm2RT7znSU-vYBBP2K5ju","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"gi2fDs5K8jRsHCYH-0FfF","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

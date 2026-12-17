@@ -1,4 +1,4 @@
-:HL["/letovo-atlas/_next/static/chunks/00ze9s87jcul6.css","style"]
+:HL["/letovo-atlas/_next/static/chunks/37iqzoemkslb3.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"Nl4PF7dYu96b4ZnEWtov7","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"S1shJNcuat2Sc6r4umvXo","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
